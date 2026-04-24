@@ -1,0 +1,61 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Data files
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Trained models
+models/
+*.cbm
+*.pkl
+*.joblib
+
+# Python 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Jupyter 
+.ipynb_checkpoints/
+*.ipynb
+
+# Virtual environments 
+venv/
+.venv/
+env/
+
+# IDE 
+.vscode/
+.idea/
+*.swp
+
+# Docker 
+*.log
+
+# OS 
+.DS_Store
+Thumbs.db
+
+# Secret file
+src/data/data_preparation_v_1_0.py
+
+# CatBoost Files
+**/catboost_info/
+
+/model_output/
+*.json
+/model_output_without_punctuation_and_max_length_512/
+*.json
+/model_output_without_punctuation_and_max_length_1024/
+*.json
